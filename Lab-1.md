@@ -13,3 +13,7 @@
 * GitHub with iterations and tasks, the screenshots architecture diagram, workflow diagram and pseudocode has been uploaded.
 
 # Screenshots:
+![Board](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_1/Document/Screenshots/Board.png)
+![Milestone1](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_1/Document/Screenshots/Milestone1.png)
+![Milestone2](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_1/Document/Screenshots/Milestone2.png)
+![Milestone3](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_1/Document/Screenshots/Milestone3.png)
