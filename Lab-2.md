@@ -14,5 +14,5 @@ Counting same courses have been enrolled by two students, word count and map red
 
 https://github.com/wangchen2317199/5542-Lab/tree/master/Lab_2/Document
 ![Input](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_2/Document/Input.png)
-![Map Reduce Diagram](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_2/Document/Map Reduce Diagram.png)
+![Map Reduce Diagram](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_2/Document/Map%20Reduce%20Diagram.jpg)
 ![Output](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_2/Document/Output.png)
