@@ -12,6 +12,7 @@ None.
 
 # Brief Description about your Implementation:
 
-GitHub with iterations and tasks, the screenshots architecture diagram, workflow diagram and pseudocode has been uploaded.
+Machine Learning Task: My dataset are different kinds of spoons and forks, it can help kids to distinguish the forks and spoons. Some examples of dataset have been showed below.
+Google Conversion API: Details have been showed on source code and screenshot.
 
 # Screenshots:
