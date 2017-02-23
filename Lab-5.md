@@ -22,5 +22,11 @@
 
 https://github.com/wangchen2317199/5542-Lab/tree/master/Lab_5/Document
 * 1.Spark Programming Output:
+![Image_Classification_Output](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_5/Document/Image_Classification_Output.png)
+Datasets of spark programming:
+![fork](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_5/Source/Machine_Learning_Task/data/train/fork/1.jpg)
+![knife](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_5/Source/Machine_Learning_Task/data/train/knife/1.jpg)
+![spoon](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_5/Source/Machine_Learning_Task/data/train/spoon/17.jpg)
 * 2.Client Application using Spark API:
 * 3.Google Conversion Actions API:
+![Google_Conversion_Output](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_5/Document/Google_Conversion_Output.png)
