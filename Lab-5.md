@@ -10,7 +10,7 @@
 
 # Question:
 
-Some images look good on google image, but when I download it, they will display nothing when they are opened on the apps then they cannot be used for image classification neither training or testing, it will give "Exception in thread "main" java.lang.NullPointerException" exception, it confused me a lot of time. When I replace those images with others, the system worked very well.
+* Some images look good on google image, but when I download it, they will display nothing when they are opened on the apps then they cannot be used for image classification neither training or testing, it will give "Exception in thread "main" java.lang.NullPointerException" exception, it confused me a lot of time. When I replace those images with others, the system worked very well.
 
 # Brief Description about your Implementation:
 
@@ -21,4 +21,6 @@ Some images look good on google image, but when I download it, they will display
 # Screenshots:
 
 https://github.com/wangchen2317199/5542-Lab/tree/master/Lab_5/Document
-Spark Programming Output:
+* 1.Spark Programming Output:
+* 2.Client Application using Spark API:
+* 3.Google Conversion Actions API:
