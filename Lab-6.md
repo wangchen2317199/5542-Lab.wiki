@@ -23,4 +23,12 @@ None.
 
 https://github.com/wangchen2317199/5542-Lab/tree/master/Lab_6/Document
 
-1.Spark Programming Output: 
+* 1.Spark Programming:
+* Datasets:![Fork](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_6/Source/MachineLearningTask/data/Fork.jpg)
+![Knife](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_6/Source/MachineLearningTask/data/Knife.jpg)
+![Spoon](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_6/Source/MachineLearningTask/data/Spoon.jpg)
+* Output:![DecisionTree_Output](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_6/Document/DecisionTree_Output.png)
+![RandomForest_Output](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_6/Document/RandomForest_Output.png)
+* Android Application:
+![AndoridApplication](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_6/Document/AndoridApplication.jpg)
+![AndoridApplication_Output](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_6/Document/AndoridApplication_Output.jpg)
