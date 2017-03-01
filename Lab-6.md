@@ -31,4 +31,4 @@ https://github.com/wangchen2317199/5542-Lab/tree/master/Lab_6/Document
 ![RandomForest_Output](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_6/Document/RandomForest_Output.png)
 * Android Application:
 ![AndoridApplication](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_6/Document/AndoridApplication.jpg)
-![AndoridApplication_Output](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_6/Document/AndoridApplication_Output.jpg)
+![AndoridApplication_Output](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_6/Document/AndroidApplication_Output.png)
