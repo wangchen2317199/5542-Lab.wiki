@@ -20,5 +20,8 @@ None.
 https://github.com/wangchen2317199/5542-Lab/tree/master/Lab_7/Document
 
 * Input:
+![Input](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_7/Document/Input.png)
 * Result of linear regression:
+![LinearRegression_Output](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_7/Document/LinearRegression_Output.png)
 * Result of Plot training cost using Matplotlib:
+![Plot_Output](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_7/Document/Plot_Output.png)
