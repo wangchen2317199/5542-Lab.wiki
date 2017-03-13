@@ -1,4 +1,4 @@
-# Lab Assignment 2:
+# Lab Assignment 3:
 
 * Write a spark program for the following Machine Learning Tasks.  
 * Build a simple application to give the summary of a video by using Clarifai API. Using OpenImg Library to the key-frame images from the clarifai API.
