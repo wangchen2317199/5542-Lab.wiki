@@ -37,5 +37,7 @@ None.
 * Tensor Board:![TensorBoard_Scalars](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_8/Document/TensorBoard_Scalars.png)
 ![TensorBoard_Scalars](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_8/Document/TensorBoard_Scalars.png)
 * 2. Cardboard App:
+* Before jump:
 ![Cardboard_beforejump](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_8/Document/Cardboard_beforejump.png)
+* After jump:
 ![Cardboard_afterjump](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_8/Document/Cardboard_afterjump.png)
