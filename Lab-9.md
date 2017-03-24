@@ -14,8 +14,8 @@
 None.
 
 # Brief Description about your Implementation:
-1.The dataset I used in this lab are NMD data set, which is Nottingham Music Database. It contains over 1000 Folk Tunes stored in a special text format. It's  the real world data set that can train machine than the system can help users to find if the tunes are accuracy. The CNN mode has been built by this data set and the CNN and TensorBoard output has been show following.
-2.It's a web application that can answer question based on user's input URL of emoji and question. The webpage and Output has been show following.
+* 1.The dataset I used in this lab are NMD data set, which is Nottingham Music Database. It contains over 1000 Folk Tunes stored in a special text format. It's  the real world data set that can train machine than the system can help users to find if the tunes are accuracy. The CNN mode has been built by this data set and the CNN and TensorBoard output has been show following.
+* 2.It's a web application that can answer question based on user's input URL of emoji and question. The webpage and Output has been show following.
 
 # Sceenshots:
 * https://github.com/wangchen2317199/5542-Lab/tree/master/Lab_9/Document
