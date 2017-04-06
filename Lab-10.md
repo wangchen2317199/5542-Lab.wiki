@@ -16,8 +16,8 @@ The retrain log about inception model can be submitted to the GitHub because its
 
 # Brief Description about your Implementation:
 
-1.I use daily supplies data set to retrain the inception model which are knifes, forks and spoons. The accuracy of retrained result and the scalar, graph, distribution and histogram about trained and validation log has been showed at the screenshots file.
-2.It's a web application that can give an image classification based on users' choice from their computer. It can just only classify the knife, fork and spoon.
+* 1.I use daily supplies data set to retrain the inception model which are knifes, forks and spoons. The accuracy of retrained result and the scalar, graph, distribution and histogram about trained and validation log has been showed at the screenshots file.
+* 2.It's a web application that can give an image classification based on users' choice from their computer. It can just only classify the knife, fork and spoon.
  
 # Sceenshots:
 
