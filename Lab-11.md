@@ -11,7 +11,7 @@
 
 # Question:
 
-Parts files in model of Tensorflow is larger than 100M, it is not uploaded to the github
+* Parts files in model of Tensorflow is larger than 100M, so it is not uploaded to the github.
 
 # Brief Description about your Implementation:
 
@@ -20,7 +20,7 @@ Parts files in model of Tensorflow is larger than 100M, it is not uploaded to th
  
 # Sceenshots:
 
-https://github.com/wangchen2317199/5542-Lab/tree/master/Lab_11/Document
+https://github.com/wangchen2317199/5542-Lab/tree/master/Lab_11/Documents
 
 * 1.Tensorflow:
 * Testing Images:![1](https://github.com/wangchen2317199/5542-Lab/blob/master/Lab_11/Source/Tensorflow/1.JPG)
